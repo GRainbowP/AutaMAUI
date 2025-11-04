@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AutaMAUI.MainPage"
+             BackgroundColor="#E8F5E9">
+
+    <ScrollView Padding="10">
+        <VerticalStackLayout>
+            <Image x:Name="zdjAuta" Source="szary.png" HeightRequest="150" Aspect="AspectFit"/>
+
+            <Label Text="Konfigurator wyposażenia" TextColor="White" FontAttributes="Bold" HorizontalOptions="Fill" HorizontalTextAlignment="Center" FontSize="25" BackgroundColor="#1B5E20" Padding="5" />
+            
+            <Label Text="Wybierz kolor lakieur" TextColor="#5D9B5D" FontSize="18" FontAttributes="Bold" HorizontalOptions="Center" Margin="5" />
+            <Picker x:Name="picker" HorizontalOptions="Center" BackgroundColor="#E1F1E1" TextColor="Black" SelectedIndexChanged="picker_SelectedIndexChanged">
+                <Picker.ItemsSource>
+                    <x:Array Type="{x:Type x:String}"> 
+                        <x:String>szary</x:String>
+                        <x:String>czerwony</x:String>
+                        <x:String>zielony</x:String>
+                        <x:String>żółty</x:String>
+                        <x:String>granatowy</x:String>
+                    </x:Array>
+                </Picker.ItemsSource>
+            </Picker>
+
+            <BoxView HeightRequest="2" BackgroundColor="#BDBDBD" Margin="0,10"/>
+
+            <Label Text="Felgi" TextColor="#5D9B5D" FontSize="18" FontAttributes="Bold" HorizontalOptions="Center" Margin="5" />
+
+            <HorizontalStackLayout HorizontalOptions="Center" BackgroundColor="#9AEB9A" Spacing="50">
+                <RadioButton Content="Stalowe" GroupName="Felgi" IsChecked="True" TextColor="Black"  />
+                <RadioButton Content="Aluminiowe" GroupName="Felgi" TextColor="Black" />
+            </HorizontalStackLayout>
+
+            <Label Text="Wybierz dodatkowe wyposażenie" TextColor="#5D9B5D" FontSize="18" FontAttributes="Bold" HorizontalOptions="Center" Margin="5" />
+
+            <HorizontalStackLayout>
+                <CheckBox />
+                <Label Text="Czujniki parkowania" TextColor="Black" VerticalOptions="Center" />
+            </HorizontalStackLayout>
+            <HorizontalStackLayout>
+                <CheckBox />
+                <Label Text="Climatronic" TextColor="Black" VerticalOptions="Center" />
+            </HorizontalStackLayout>
+            <HorizontalStackLayout>
+                <CheckBox />
+                <Label Text="Nawigacja" TextColor="Black" VerticalOptions="Center" />
+            </HorizontalStackLayout>
+
+            <BoxView HeightRequest="2" BackgroundColor="#BDBDBD" Margin="0,10"/>
+
+            <Label Text="Wycena" TextColor="#5D9B5D" FontSize="18" FontAttributes="Bold" HorizontalOptions="Center" Margin="5" />
+
+            <Label x:Name="cennik" Text="Cena bazowa: 75000 PLN &#10; &#10; RAZEM: 75000 PLN" TextColor="Black" HorizontalOptions="End" />
+            
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

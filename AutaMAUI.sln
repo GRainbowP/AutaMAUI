@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36603.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AutaMAUI", "AutaMAUI\AutaMAUI.csproj", "{84F33545-F5E4-4E93-9FE6-244C7B76EEE3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{84F33545-F5E4-4E93-9FE6-244C7B76EEE3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{84F33545-F5E4-4E93-9FE6-244C7B76EEE3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{84F33545-F5E4-4E93-9FE6-244C7B76EEE3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{84F33545-F5E4-4E93-9FE6-244C7B76EEE3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F4079609-2ED0-4BA6-B049-427F8F7D9D5E}
+	EndGlobalSection
+EndGlobal
