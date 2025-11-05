@@ -13,8 +13,42 @@
         private void picker_SelectedIndexChanged(object sender, EventArgs e)
         {
             string selectedItem = picker.Items[picker.SelectedIndex];
-            auto.felgi = selectedItem;
+            auto.lakier = selectedItem;
+
             zdjAuta.Source = $"{selectedItem}.png";
+            if (selectedItem == "żółty")
+                zdjAuta.Source = "zolty.png";
+
+            handleChange();
+        }
+
+        private void RadioButton_CheckedChanged(object sender, CheckedChangedEventArgs e)
+        {
+            auto.felgi = ((RadioButton)sender).Content.ToString().ToLower();
+            handleChange();
+        }
+
+        private void czujniki_CheckedChanged(object sender, CheckedChangedEventArgs e)
+        {
+            auto.dodatkowe_wyposazenie[0] = !auto.dodatkowe_wyposazenie[0];
+            handleChange();
+        }
+
+        private void climatronic_CheckedChanged(object sender, CheckedChangedEventArgs e)
+        {
+            auto.dodatkowe_wyposazenie[1] = !auto.dodatkowe_wyposazenie[1];
+            handleChange();
+        }
+
+        private void nawigacja_CheckedChanged(object sender, CheckedChangedEventArgs e)
+        {
+            auto.dodatkowe_wyposazenie[2] = !auto.dodatkowe_wyposazenie[2];
+            handleChange();
+        }
+
+        private void handleChange()
+        {
+            cennik.Text = auto.wiadomoscCennik();
         }
     }
 
@@ -61,13 +95,13 @@
         public string wiadomoscCennik()
         {
             string wiadomosc = $"Cena bazowa: {CENA_BAZOWA} PLN";
-            if (lakier != "szary") wiadomosc += $"&#10; Lakier : {CENA_LAKIER} PLN";
-            if (felgi == "aluminiowe") wiadomosc += $"&#10; Felgi aluminiowe : {CENA_FELGI} PLN";
-            if (dodatkowe_wyposazenie[0]) wiadomosc += $"&#10; Czujniki parkowania : {CENA_CZUJNIKI} PLN";
-            if (dodatkowe_wyposazenie[1]) wiadomosc += $"&#10; Climatronic : {CENA_CLIMATRONIC} PLN";
-            if (dodatkowe_wyposazenie[2]) wiadomosc += $"&#10; Nawigacja : {CENA_NAWIGACJA} PLN";
+            if (lakier != "szary") wiadomosc += $"\nLakier: {CENA_LAKIER} PLN";
+            if (felgi == "aluminiowe") wiadomosc += $"\nFelgi aluminiowe: {CENA_FELGI} PLN";
+            if (dodatkowe_wyposazenie[0]) wiadomosc += $"\nCzujniki parkowania: {CENA_CZUJNIKI} PLN";
+            if (dodatkowe_wyposazenie[1]) wiadomosc += $"\nClimatronic: {CENA_CLIMATRONIC} PLN";
+            if (dodatkowe_wyposazenie[2]) wiadomosc += $"\nNawigacja: {CENA_NAWIGACJA} PLN";
 
-            wiadomosc += $"&#10;&#10; RAZEM: {obliczCene()} PLN";
+            wiadomosc += $"\n\nRAZEM: {obliczCene()} PLN";
 
             return wiadomosc;   
         }

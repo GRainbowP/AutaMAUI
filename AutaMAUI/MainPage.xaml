@@ -28,22 +28,22 @@
             <Label Text="Felgi" TextColor="#5D9B5D" FontSize="18" FontAttributes="Bold" HorizontalOptions="Center" Margin="5" />
 
             <HorizontalStackLayout HorizontalOptions="Center" BackgroundColor="#9AEB9A" Spacing="50">
-                <RadioButton Content="Stalowe" GroupName="Felgi" IsChecked="True" TextColor="Black"  />
-                <RadioButton Content="Aluminiowe" GroupName="Felgi" TextColor="Black" />
+                <RadioButton Content="Stalowe" GroupName="Felgi" IsChecked="True" TextColor="Black" CheckedChanged="RadioButton_CheckedChanged"  />
+                <RadioButton Content="Aluminiowe" GroupName="Felgi" TextColor="Black" CheckedChanged="RadioButton_CheckedChanged" />
             </HorizontalStackLayout>
 
             <Label Text="Wybierz dodatkowe wyposażenie" TextColor="#5D9B5D" FontSize="18" FontAttributes="Bold" HorizontalOptions="Center" Margin="5" />
 
             <HorizontalStackLayout>
-                <CheckBox />
+                <CheckBox x:Name="czujniki" CheckedChanged="czujniki_CheckedChanged" />
                 <Label Text="Czujniki parkowania" TextColor="Black" VerticalOptions="Center" />
             </HorizontalStackLayout>
             <HorizontalStackLayout>
-                <CheckBox />
+                <CheckBox x:Name="climatronic" CheckedChanged="climatronic_CheckedChanged" />
                 <Label Text="Climatronic" TextColor="Black" VerticalOptions="Center" />
             </HorizontalStackLayout>
             <HorizontalStackLayout>
-                <CheckBox />
+                <CheckBox x:Name="nawigacja" CheckedChanged="nawigacja_CheckedChanged"/>
                 <Label Text="Nawigacja" TextColor="Black" VerticalOptions="Center" />
             </HorizontalStackLayout>
 
